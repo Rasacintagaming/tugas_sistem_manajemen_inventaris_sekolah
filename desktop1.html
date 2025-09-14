@@ -1,0 +1,282 @@
+<html lang="en">
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1" name="viewport"/>
+  <title>
+   Inventories
+  </title>
+  <script src="https://cdn.tailwindcss.com">
+  </script>
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css" rel="stylesheet"/>
+  <link href="https://fonts.googleapis.com/css2?family=Inter&amp;display=swap" rel="stylesheet"/>
+  <style>
+   body {
+      font-family: "Inter", sans-serif;
+    }
+  </style>
+ </head>
+ <body class="min-h-screen bg-white">
+  <div class="flex min-h-screen">
+   <!-- Sidebar -->
+   <aside class="flex flex-col items-center bg-[#0B6B6F] w-20 sm:w-24 md:w-28 lg:w-36 xl:w-44 py-6 space-y-6">
+    <img alt="Logo of the organization with shield shape and text" class="w-12 sm:w-16 md:w-20" src="https://placehold.co/64x64/png?text=Logo"/>
+    <nav class="flex flex-col space-y-4 w-full px-2">
+     <a class="flex items-center justify-center gap-2 bg-[#0E8BFF] rounded px-2 py-1 text-white text-xs sm:text-sm font-semibold" href="#">
+      <i class="fas fa-box">
+      </i>
+      <span class="hidden sm:inline">
+       Inventories
+      </span>
+     </a>
+     <a class="flex items-center justify-center gap-2 text-[#9BD9D9] text-xs sm:text-sm font-semibold" href="#">
+      <i class="fas fa-list">
+      </i>
+      <span class="hidden sm:inline">
+       Category
+      </span>
+     </a>
+     <a class="flex items-center justify-center gap-2 text-[#9BD9D9] text-xs sm:text-sm font-semibold" href="#">
+      <i class="fas fa-map-marker-alt">
+      </i>
+      <span class="hidden sm:inline">
+       Location
+      </span>
+     </a>
+     <a class="flex items-center justify-center gap-2 text-[#9BD9D9] text-xs sm:text-sm font-semibold" href="#">
+      <i class="fas fa-cog">
+      </i>
+      <span class="hidden sm:inline">
+       Settings
+      </span>
+     </a>
+    </nav>
+    <img alt="User profile picture of a woman with dark hair" class="rounded-full w-10 sm:w-12 md:w-14" src="https://placehold.co/48x48/png?text=User"/>
+    <div class="text-center text-[#9BD9D9] text-[9px] sm:text-xs font-semibold leading-tight">
+     <div>
+      Kra Jaiden
+     </div>
+     <div class="text-[7px] sm:text-[10px] font-normal">
+      Acounting &amp; Manager Inventaris
+     </div>
+    </div>
+   </aside>
+   <!-- Main content -->
+   <main class="flex-1 p-6 sm:p-8 md:p-10 lg:p-12 xl:p-16 bg-gradient-to-br from-white via-[#F0F0F0] to-white relative overflow-x-auto">
+    <h1 class="text-2xl sm:text-3xl font-normal text-[#1A1A1A] mb-4">
+     Inventories
+    </h1>
+    <div class="flex items-center gap-4 mb-6 max-w-md">
+     <div class="flex items-center border border-gray-400 rounded-md w-full">
+      <i class="fas fa-search text-gray-400 ml-3">
+      </i>
+      <input class="flex-grow py-2 px-3 text-sm text-gray-600 rounded-r-md focus:outline-none" placeholder="Search inventory,..." type="text"/>
+     </div>
+     <button aria-label="Add new inventory" class="flex items-center justify-center bg-[#0E8BFF] rounded-full w-10 h-10 text-white text-2xl">
+      <i class="fas fa-plus">
+      </i>
+     </button>
+    </div>
+    <div class="border-b border-[#0E8BFF] w-28 flex items-center gap-2 mb-4">
+     <i class="fas fa-list text-[#0E8BFF] text-sm">
+     </i>
+     <span class="text-[#0E8BFF] text-sm font-semibold">
+      All items
+     </span>
+    </div>
+    <table class="w-full rounded-xl border border-gray-300 overflow-hidden" style="border-collapse: separate; border-spacing: 0">
+     <thead class="bg-white">
+      <tr>
+       <th class="w-12 p-3 border-b border-gray-300 text-left align-middle">
+        <input aria-label="Select all items" class="w-5 h-5 rounded border border-gray-400" type="checkbox"/>
+       </th>
+       <th class="p-3 border-b border-gray-300 text-left font-semibold text-sm text-[#1A1A1A]">
+        Nama barang
+       </th>
+       <th class="p-3 border-b border-gray-300 text-left font-semibold text-sm text-[#1A1A1A]">
+        Spesifikasi
+       </th>
+       <th class="p-3 border-b border-gray-300 text-left font-semibold text-sm text-[#1A1A1A]">
+        Foto barang
+       </th>
+       <th class="p-3 border-b border-gray-300 text-left font-semibold text-sm text-[#1A1A1A]">
+        QTY
+       </th>
+      </tr>
+     </thead>
+     <tbody class="text-sm text-[#1A1A1A]">
+      <tr class="bg-[#7BA9AA]">
+       <td class="p-3 border-b border-gray-300">
+        <input aria-label="Select Meja murid" class="w-5 h-5 rounded border border-gray-400" type="checkbox"/>
+       </td>
+       <td class="p-3 border-b border-gray-300 font-semibold">
+        Meja murid
+       </td>
+       <td class="p-3 border-b border-gray-300 text-[#2AA52A] font-normal">
+        Bagus
+       </td>
+       <td class="p-3 border-b border-gray-300">
+        <img alt="Wooden student desk with chair" class="w-10 h-10 object-cover rounded" src="https://placehold.co/40x40/png?text=Desk"/>
+       </td>
+       <td class="p-3 border-b border-gray-300 font-semibold">
+        105
+       </td>
+      </tr>
+      <tr>
+       <td class="p-3 border-b border-gray-300">
+        <input aria-label="Select Kursi murid" class="w-5 h-5 rounded border border-gray-400" type="checkbox"/>
+       </td>
+       <td class="p-3 border-b border-gray-300 font-normal">
+        Kursi murid
+       </td>
+       <td class="p-3 border-b border-gray-300 text-[#2AA52A] font-normal">
+        Sebagian bagus
+       </td>
+       <td class="p-3 border-b border-gray-300">
+        <img alt="Wooden student chair" class="w-10 h-10 object-cover rounded" src="https://placehold.co/40x40/png?text=Chair"/>
+       </td>
+       <td class="p-3 border-b border-gray-300 font-semibold">
+        150
+       </td>
+      </tr>
+      <tr class="bg-[#7BA9AA]">
+       <td class="p-3 border-b border-gray-300">
+        <input aria-label="Select Papan tulis" class="w-5 h-5 rounded border border-gray-400" type="checkbox"/>
+       </td>
+       <td class="p-3 border-b border-gray-300 font-normal">
+        Papan tulis
+       </td>
+       <td class="p-3 border-b border-gray-300 text-[#D67E00] font-normal">
+        Kurang bagus
+       </td>
+       <td class="p-3 border-b border-gray-300">
+        <img alt="Whiteboard with some writing" class="w-10 h-10 object-cover rounded" src="https://placehold.co/40x40/png?text=Whiteboard"/>
+       </td>
+       <td class="p-3 border-b border-gray-300 font-semibold">
+        32
+       </td>
+      </tr>
+      <tr>
+       <td class="p-3 border-b border-gray-300">
+        <input aria-label="Select Papan pengumuman" class="w-5 h-5 rounded border border-gray-400" type="checkbox"/>
+       </td>
+       <td class="p-3 border-b border-gray-300 font-normal">
+        Papan pengumuman
+       </td>
+       <td class="p-3 border-b border-gray-300 text-[#2AA52A] font-normal">
+        Sangat Bagus
+       </td>
+       <td class="p-3 border-b border-gray-300">
+        <img alt="Notice board with pinned notes" class="w-10 h-10 object-cover rounded" src="https://placehold.co/40x40/png?text=Notice+Board"/>
+       </td>
+       <td class="p-3 border-b border-gray-300 font-semibold">
+        15
+       </td>
+      </tr>
+      <tr class="bg-[#7BA9AA]">
+       <td class="p-3 border-b border-gray-300">
+        <input aria-label="Select Meja guru" class="w-5 h-5 rounded border border-gray-400" type="checkbox"/>
+       </td>
+       <td class="p-3 border-b border-gray-300 font-normal">
+        Meja guru
+       </td>
+       <td class="p-3 border-b border-gray-300 text-[#2AA52A] font-normal">
+        Bagus
+       </td>
+       <td class="p-3 border-b border-gray-300">
+        <img alt="Wooden teacher desk" class="w-10 h-10 object-cover rounded" src="https://placehold.co/40x40/png?text=Teacher+Desk"/>
+       </td>
+       <td class="p-3 border-b border-gray-300 font-semibold">
+        43
+       </td>
+      </tr>
+      <tr>
+       <td class="p-3 border-b border-gray-300">
+        <input aria-label="Select Proyektor Epson" class="w-5 h-5 rounded border border-gray-400" type="checkbox"/>
+       </td>
+       <td class="p-3 border-b border-gray-300 font-normal">
+        Proyektor Epson
+       </td>
+       <td class="p-3 border-b border-gray-300 text-[#2AA52A] font-normal">
+        Sangat Bagus
+       </td>
+       <td class="p-3 border-b border-gray-300">
+        <img alt="Epson projector device" class="w-10 h-10 object-cover rounded" src="https://placehold.co/40x40/png?text=Projector"/>
+       </td>
+       <td class="p-3 border-b border-gray-300 font-semibold">
+        16
+       </td>
+      </tr>
+      <tr class="bg-[#7BA9AA]">
+       <td class="p-3 border-b border-gray-300">
+        <input aria-label="Select Speaker &amp; sound system" class="w-5 h-5 rounded border border-gray-400" type="checkbox"/>
+       </td>
+       <td class="p-3 border-b border-gray-300 font-normal text-[10px]">
+        Speaker &amp; sound system
+       </td>
+       <td class="p-3 border-b border-gray-300 text-[#FF0000] font-normal">
+        Perlu di perbaiki
+       </td>
+       <td class="p-3 border-b border-gray-300">
+        <img alt="Black speaker device" class="w-10 h-10 object-cover rounded" src="https://placehold.co/40x40/png?text=Speaker"/>
+       </td>
+       <td class="p-3 border-b border-gray-300 font-semibold">
+        12
+       </td>
+      </tr>
+      <tr>
+       <td class="p-3 border-b border-gray-300">
+        <input aria-label="Select Printer" class="w-5 h-5 rounded border border-gray-400" type="checkbox"/>
+       </td>
+       <td class="p-3 border-b border-gray-300 font-semibold">
+        Printer
+       </td>
+       <td class="p-3 border-b border-gray-300 text-[#2AA52A] font-normal">
+        Sebagian Bagus
+       </td>
+       <td class="p-3 border-b border-gray-300">
+        <img alt="Printer device with paper" class="w-10 h-10 object-cover rounded" src="https://placehold.co/40x40/png?text=Printer"/>
+       </td>
+       <td class="p-3 border-b border-gray-300 font-semibold">
+        28
+       </td>
+      </tr>
+      <tr class="bg-[#7BA9AA]">
+       <td class="p-3 border-b border-gray-300">
+        <input aria-label="Select Rak buku" class="w-5 h-5 rounded border border-gray-400" type="checkbox"/>
+       </td>
+       <td class="p-3 border-b border-gray-300 font-normal">
+        Rak buku
+       </td>
+       <td class="p-3 border-b border-gray-300 text-[#D67E00] font-normal">
+        Kurang Bagus
+       </td>
+       <td class="p-3 border-b border-gray-300">
+        <img alt="Wooden bookshelf with books" class="w-10 h-10 object-cover rounded" src="https://placehold.co/40x40/png?text=Bookshelf"/>
+       </td>
+       <td class="p-3 border-b border-gray-300 font-semibold">
+        68
+       </td>
+      </tr>
+      <tr>
+       <td class="p-3 border-gray-300">
+        <input aria-label="Select Buku pelajaran &amp; referensi" class="w-5 h-5 rounded border border-gray-400" type="checkbox"/>
+       </td>
+       <td class="p-3 border-gray-300 text-[10px] font-normal">
+        Buku pelajaran &amp; referensi
+       </td>
+       <td class="p-3 border-gray-300 text-[#2AA52A] font-normal">
+        Bagus
+       </td>
+       <td class="p-3 border-gray-300">
+        <img alt="Stack of textbooks and reference books" class="w-10 h-10 object-cover rounded" src="https://placehold.co/40x40/png?text=Books"/>
+       </td>
+       <td class="p-3 border-gray-300 font-semibold">
+        358
+       </td>
+      </tr>
+     </tbody>
+    </table>
+   </main>
+  </div>
+ </body>
+</html>
